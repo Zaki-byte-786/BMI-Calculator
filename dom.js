@@ -18,13 +18,13 @@ form.addEventListener('submit', function(e){
         const bmi = (weight / ((height * height) / 10000)).toFixed(2);
         results.textContent = `Your BMI is ${bmi}`;
         if(bmi < 18.5){
-            results.textContent += ' (Underweight)';
+            results.textContent += ' (You are Underweight)';
         }
         else if(bmi >= 18.5 && bmi <= 24.9){
-            results.textContent += ' (Normal weight)';
+            results.textContent += ' (You have Normal weight)';
         }
         else{
-            results.textContent += ' (Overweight)';
+            results.textContent += ' (You are Overweight)';
         }
     }
 })
