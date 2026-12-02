@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+
+.navbar {
+    height: 100px;
+    background-color: #eeeeee;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+
+    border: 2px solid #999;
+    font-size: 18px;
+}
+
+.navbar button {
+    padding: 4px 18px;
+
+    background-color: #eeeeee;
+    border: 1px solid #888;
+    border-radius: 3px;
+
+    cursor: pointer;
+
+    
+}
+
+.navbar button:hover {
+    background-color: #fc1414; /* Subtle color change when hovered */
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+}
+
+.container {
+    width: 350px;
+    margin: 30px auto;
+}
+
+
+.container h1 {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.container form p {
+    margin-bottom: 25px;
+    /* margin-top: 100px; */
+}
+
+.container label {
+    font-size: 15px;
+}
+
+.container input {
+    width: 108px;
+    height: 19px;
+
+    margin-left: 5px;
+
+    /* border: none; */
+    padding: 2px;
+}
+
+.container form > button {
+    display: block;
+
+    margin: 5px auto 20px;
+
+    padding: 2px 20px;
+
+    font-size: 18px;
+
+    background-color: #eeeeee;
+    border: 1px solid black;
+    border-radius: 5px;
+
+    cursor: pointer;
+
+
+}
+
+.container form > button:hover {
+    background-color: #fc1414; /* Subtle color change when hovered */
+}
+
+#weight-guide {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 0;
+    margin-bottom: 20px;
+}
+
+
+#weight-guide h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+#weight-guide p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+#results{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
