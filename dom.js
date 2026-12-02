@@ -9,10 +9,10 @@ form.addEventListener('submit', function(e){
     const results = document.querySelector('#results');
 
     if(height === '' || height <= 0 || isNaN(height)){
-        results.textContent = 'Please enter a valid height';
+        results.textContent = `Please enter a valid height as the input is a ${height}`;
     }
     else if(weight === '' || weight <= 0 || isNaN(weight)){
-        results.textContent = 'Please enter a valid weight';
+        results.textContent = `Please enter a valid weight as the input is a ${weight}`;
     }
     else{
         const bmi = (weight / ((height * height) / 10000)).toFixed(2);
